@@ -1,24 +1,19 @@
-
-/* --------------------------------
-   GENERAL WEBSITE STYLING
--------------------------------- */
-
 * {
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f5f5f5;
     color: #171717;
     line-height: 1.6;
+    border:10px solid black;
+    padding:0;
+    margin:15px;
 }
 
 
-/* --------------------------------
-   HEADER
--------------------------------- */
+/* Header */
 
 header {
     background-color: #D00000;
@@ -29,9 +24,12 @@ header {
 }
 
 header h1 {
+    font-family:sportsdaybold;
     font-size: 38px;
     margin: 0;
     letter-spacing: 1px;
+    text-shadow:2px 2px 5px rgba(255,255,255,1);
+    color:black;
 }
 
 .tagline {
@@ -41,9 +39,7 @@ header h1 {
 }
 
 
-/* --------------------------------
-   NAVIGATION BAR
--------------------------------- */
+/* Navigation */
 
 nav {
     display: flex;
@@ -74,9 +70,7 @@ nav a.active {
 }
 
 
-/* --------------------------------
-   MAIN CONTENT
--------------------------------- */
+/* Main Content */
 
 main {
     max-width: 1250px;
@@ -104,9 +98,7 @@ section {
 }
 
 
-/* --------------------------------
-   HOME PAGE HERO SECTION
--------------------------------- */
+/* Home Page*/
 
 .hero {
     display: flex;
@@ -150,22 +142,12 @@ section {
     background-color: black;
 }
 
-
-/* --------------------------------
-   INTRODUCTION SECTION
--------------------------------- */
-
 .intro-section {
     background-color: white;
     padding: 25px;
     border-left: 7px solid #D00000;
     margin-top: 35px;
 }
-
-
-/* --------------------------------
-   SEASON HIGHLIGHT CARDS
--------------------------------- */
 
 .section-description {
     margin-bottom: 25px;
@@ -197,9 +179,7 @@ section {
 }
 
 
-/* --------------------------------
-   FEATURED PLAYERS
--------------------------------- */
+/* Players */
 
 .featured-section {
     text-align: center;
@@ -231,11 +211,6 @@ section {
     margin-bottom: 0;
 }
 
-
-/* --------------------------------
-   WHY NEBRASKA SECTION
--------------------------------- */
-
 .why-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -249,11 +224,6 @@ section {
     border-radius: 7px;
 }
 
-
-/* --------------------------------
-   PAGE INTRODUCTION
--------------------------------- */
-
 .page-intro {
     background-color: white;
     padding: 25px;
@@ -261,11 +231,6 @@ section {
     border-radius: 8px;
     margin-bottom: 35px;
 }
-
-
-/* --------------------------------
-   PLAYER CARDS
--------------------------------- */
 
 .player-grid {
     display: grid;
@@ -312,9 +277,7 @@ section {
 }
 
 
-/* --------------------------------
-   AWARDS TABLE
--------------------------------- */
+/* Awards Table */
 
 .table-container {
     width: 100%;
@@ -349,9 +312,7 @@ tr:hover {
 }
 
 
-/* --------------------------------
-   VOLLEYBALL POSITIONS
--------------------------------- */
+/* VB Positions */
 
 .position-grid {
     display: grid;
@@ -367,9 +328,7 @@ tr:hover {
 }
 
 
-/* --------------------------------
-   SEASON HISTORY PAGE
--------------------------------- */
+/* History */
 
 .history-grid {
     display: grid;
@@ -416,9 +375,7 @@ tr:hover {
 }
 
 
-/* --------------------------------
-   QUIZ PAGE
--------------------------------- */
+/* Quiz*/
 
 .quiz-intro {
     text-align: center;
@@ -490,9 +447,7 @@ tr:hover {
 }
 
 
-/* --------------------------------
-   FOOTER
--------------------------------- */
+/* Footer */
 
 footer {
     background-color: black;
@@ -507,9 +462,7 @@ footer p {
 }
 
 
-/* --------------------------------
-   TABLET RESPONSIVE DESIGN
--------------------------------- */
+/* TABLET RESPONSIVE DESIGN */
 
 @media screen and (max-width: 900px) {
 
@@ -539,9 +492,7 @@ footer p {
 }
 
 
-/* --------------------------------
-   MOBILE RESPONSIVE DESIGN
--------------------------------- */
+/* MOBILE RESPONSIVE DESIGN */
 
 @media screen and (max-width: 600px) {
 
